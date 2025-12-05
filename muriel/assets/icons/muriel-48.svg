@@ -1,0 +1,19 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ghostGrad48" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#e8e8e8"/>
+    </linearGradient>
+    <linearGradient id="bgGrad48" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="22" fill="url(#bgGrad48)"/>
+  <path d="M24 8 C13 8 9 18 9 26 L9 38 Q13 34 15 38 Q17 34 19 38 Q21 34 24 38 Q27 34 29 38 Q31 34 33 38 Q35 34 39 38 L39 26 C39 18 35 8 24 8Z" fill="url(#ghostGrad48)" stroke="#ccc" stroke-width="1"/>
+  <ellipse cx="18" cy="22" rx="3" ry="4" fill="#333"/>
+  <ellipse cx="30" cy="22" rx="3" ry="4" fill="#333"/>
+  <ellipse cx="19" cy="21" rx="1" ry="1.5" fill="#fff"/>
+  <ellipse cx="31" cy="21" rx="1" ry="1.5" fill="#fff"/>
+  <path d="M18 30 Q24 35 30 30" stroke="#667eea" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

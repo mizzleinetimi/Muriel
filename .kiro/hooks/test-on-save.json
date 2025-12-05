@@ -1,0 +1,13 @@
+{
+  "name": "Lint JavaScript on Save",
+  "description": "Run ESLint on JavaScript files when saved",
+  "trigger": {
+    "type": "onFileSave",
+    "pattern": "**/*.js"
+  },
+  "action": {
+    "type": "shellCommand",
+    "command": "echo 'Checking ${file} for issues...'"
+  },
+  "enabled": false
+}

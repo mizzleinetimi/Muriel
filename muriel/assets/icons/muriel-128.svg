@@ -1,0 +1,36 @@
+<svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ghostGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#e8e8e8"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#bgGrad)"/>
+  
+  <!-- Ghost body -->
+  <path d="M64 20 C35 20 24 48 24 68 L24 100 Q34 90 40 100 Q46 90 52 100 Q58 90 64 100 Q70 90 76 100 Q82 90 88 100 Q94 90 104 100 L104 68 C104 48 93 20 64 20Z" 
+        fill="url(#ghostGrad)" 
+        stroke="#ccc" 
+        stroke-width="2"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="48" cy="58" rx="9" ry="11" fill="#333"/>
+  <ellipse cx="80" cy="58" rx="9" ry="11" fill="#333"/>
+  
+  <!-- Eye highlights -->
+  <ellipse cx="51" cy="55" rx="3" ry="4" fill="#fff"/>
+  <ellipse cx="83" cy="55" rx="3" ry="4" fill="#fff"/>
+  
+  <!-- Smile -->
+  <path d="M48 78 Q64 92 80 78" stroke="#667eea" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Blush -->
+  <ellipse cx="35" cy="68" rx="8" ry="5" fill="#ffcdd2" opacity="0.6"/>
+  <ellipse cx="93" cy="68" rx="8" ry="5" fill="#ffcdd2" opacity="0.6"/>
+</svg>

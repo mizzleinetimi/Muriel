@@ -1,0 +1,13 @@
+{
+  "name": "Validate Manifest on Change",
+  "description": "Validate Chrome extension manifest.json when modified",
+  "trigger": {
+    "type": "onFileSave",
+    "pattern": "**/manifest.json"
+  },
+  "action": {
+    "type": "agentMessage",
+    "message": "Please validate the manifest.json file for Chrome Extension Manifest V3 compliance. Check for required fields, proper permissions, and correct file paths."
+  },
+  "enabled": true
+}

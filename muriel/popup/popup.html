@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muriel</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header class="header">
+      <div class="ghost-avatar" id="ghostAvatar">👻</div>
+      <div class="header-info">
+        <h1>Muriel</h1>
+        <p class="mood-text" id="moodText">Watching you...</p>
+      </div>
+      <button class="settings-btn" id="settingsBtn" title="Settings">⚙️</button>
+    </header>
+
+    <section class="stats-section">
+      <div class="stat-card">
+        <div class="stat-value" id="productivityScore">--</div>
+        <div class="stat-label">Productivity</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="focusTime">--</div>
+        <div class="stat-label">Focus Time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="idleTime">--</div>
+        <div class="stat-label">Idle Time</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="tasksCompleted">--</div>
+        <div class="stat-label">Tasks Done</div>
+      </div>
+    </section>
+
+    <div id="aiStatus" class="ai-status" style="display: none;"></div>
+
+    <section class="tasks-section">
+      <div class="section-header">
+        <h2>Today's Tasks</h2>
+        <span class="task-count" id="taskCount">0/0</span>
+      </div>
+      
+      <form class="add-task-form" id="addTaskForm">
+        <input type="text" id="taskInput" placeholder="What do you need to do?" autocomplete="off">
+        <button type="submit">+</button>
+      </form>
+
+      <ul class="task-list" id="taskList">
+        <!-- Tasks will be rendered here -->
+      </ul>
+      
+      <p class="empty-state" id="emptyState">No tasks yet. Add one above!</p>
+    </section>
+
+    <section class="insights-section" id="insightsSection">
+      <h2>Top Sites Today</h2>
+      <ul class="site-list" id="siteList">
+        <!-- Sites will be rendered here -->
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <button class="ghost-speak-btn" id="ghostSpeakBtn">
+        💬 Ask Muriel
+      </button>
+    </footer>
+  </div>
+
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

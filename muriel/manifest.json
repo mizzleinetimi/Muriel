@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "Muriel - Your Productivity Ghost",
+  "version": "1.0.0",
+  "description": "A friendly ghost that haunts your browser, tracking productivity and keeping you on task with snarky AI-powered comments.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "alarms",
+    "notifications",
+    "idle"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/ghost.js"],
+      "css": ["content/ghost.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icons/muriel-16.png",
+      "48": "assets/icons/muriel-48.png",
+      "128": "assets/icons/muriel-128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "icons": {
+    "16": "assets/icons/muriel-16.png",
+    "48": "assets/icons/muriel-48.png",
+    "128": "assets/icons/muriel-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
